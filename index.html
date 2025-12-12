@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CoinMarketCap Toolbar — Installation</title>
+  <meta name="description" content="Install the CoinMarketCap toolbar to get quick price peek, alerts, and launch rewards." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">CM</div>
+        <div class="brand-text">
+          <h1>COINMARKETCAP TOOLBAR INSTALLATION</h1>
+          <p class="sub">Quick view prices, claim launch rewards, and handle withdrawals</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#profile">Profile</a>
+        <a href="#install">Install</a>
+        <a href="#gift-hub" class="cta">Launch with Gift Hub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h2>Install Now — How it works</h2>
+          <p class="lead">Open your CMC account, click <strong>Launch</strong>, or recharge your voucher via Bitcoin if needed. Lightweight and privacy friendly.</p>
+
+          <div class="hero-actions">
+            <button class="btn primary" onclick="onInstallClick()">Install Now</button>
+            <a href="#how-it-works" class="btn ghost">How it works</a>
+          </div>
+
+          <ul class="features-list">
+            <li>Quick view market prices and claim launch rewards</li>
+            <li>CMC diamond withdrawal, assets withdrawal, and salary payment</li>
+            <li>Lightweight and privacy friendly</li>
+            <li>Claim CMC vouchers during launch</li>
+          </ul>
+
+          <div class="recharge card">
+            <h4>Recharge voucher via Bitcoin</h4>
+            <p class="muted">If you can't find Launch in your account, recharge using the address below:</p>
+            <div class="wallet-block">
+              <div><strong>Wallet address</strong></div>
+              <div class="wallet-value">bc1qkftftykt4emt2wrpf685kpyjqe4qdyyr5a4z0e</div>
+              <div class="muted small">Recharge amount: <strong>$59.00</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="profile card" id="profile">
+            <h3>User ID</h3>
+
+            <div class="photo-upload">
+              <label for="userPhoto" class="photo-placeholder" id="photoPlaceholder">
+                <span>Upload user ID photo</span>
+              </label>
+              <input type="file" id="userPhoto" accept="image/*" onchange="previewPhoto(event)" />
+            </div>
+
+            <div class="profile-info">
+              <div class="info-row"><span class="label">Name:</span> <span class="value">Gary Jorgensen</span></div>
+              <div class="info-row"><span class="label">Country:</span> <span class="value">United State</span></div>
+              <div class="info-row"><span class="label">Email address:</span> <span class="value">atomsmasher03@gmail.com</span></div>
+              <div class="info-row"><span class="label">Rank:</span> <span class="value">CMC Ambassador</span></div>
+              <div class="info-row"><span class="label">Crypto type:</span> <span class="value">BTC</span></div>
+              <div class="info-row"><span class="label">Wallet type:</span> <span class="value">Binance.US</span></div>
+              <div class="info-row wallet-row"><span class="label">Wallet address (BTC):</span>
+                <div class="value multiline">1EKdaay8TDXiP9CV3yTrNpycuJcbTA89dM</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="screenshot">
+            <!-- Replace with your toolbar screenshot file -->
+            <img src="placeholder-toolbar-screenshot.png" alt="Toolbar popup showing price and actions" />
+          </div>
+          <div class="screenshot-caption">Screenshot: toolbar popup showing price and actions</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="container section">
+      <h3>Install instructions</h3>
+      <p class="muted">Choose your browser or follow the manual install if you use a developer build.</p>
+
+      <div class="install-grid">
+        <div class="card">
+          <div class="card-head">
+            <strong>Chrome</strong>
+            <span class="ver">v1.0.0</span>
+          </div>
+          <div class="card-body">
+            <button class="btn" onclick="onStoreOpen('chrome')">Get from Chrome Web Store</button>
+            <a href="#" class="link small">Manual install</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <strong>Edge</strong>
+            <span class="ver">v1.0.0</span>
+          </div>
+          <div class="card-body">
+            <button class="btn" onclick="onStoreOpen('edge')">Get from Microsoft Store</button>
+            <a href="#" class="link small">Manual install</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <strong>Firefox</strong>
+            <span class="ver">v1.0.0</span>
+          </div>
+          <div class="card-body">
+            <button class="btn" onclick="onStoreOpen('firefox')">Get from Firefox Add-ons</button>
+            <a href="#" class="link small">Manual install</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="manual card manual-card">
+        <h4>Manual install (developer)</h4>
+        <ol>
+          <li>Download the extension zip from your developer console or repo.</li>
+          <li>Unpack and open your browser extensions page.</li>
+          <li>Enable developer mode and load the unpacked extension folder.</li>
+        </ol>
+        <p class="muted">Manual install is for advanced users only.</p>
+      </div>
+    </section>
+
+    <section id="gift-hub" class="container section">
+      <h3>Gift Hub launch</h3>
+      <p class="muted">We are launching the toolbar to your main CoinMarketCap portfolio. Connect your wallet, then click on installation.</p>
+
+      <div class="gift-actions">
+        <button class="btn outline" onclick="onWalletConnect()">Connect wallet</button>
+        <button class="btn amber" onclick="onClaimReward()">Click on installation</button>
+      </div>
+
+      <div class="gift-grid">
+        <div class="card">
+          <h5>What you get</h5>
+          <ul>
+            <li>Exclusive toolbar badge</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h5>Secure flow</h5>
+          <p class="muted">We never take custody of your assets. Wallet connection is only used to verify eligibility for withdrawal.</p>
+          <p class="muted">Connect wallet for withdrawal: BTC, ETH, USDT.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="container section">
+      <h3>How it works</h3>
+      <ol>
+        <li>Install the toolbar from your browser store.</li>
+        <li>Open the toolbar and set the coins you want to track.</li>
+        <li>Opt into alerts and link Gift Hub to claim launch rewards.</li>
+      </ol>
+    </section>
+
+    <section id="faq" class="container section">
+      <h3>FAQ</h3>
+
+      <details class="faq-item">
+        <summary>Is the toolbar safe?</summary>
+        <p class="muted">Yes. The toolbar requests limited permissions. We publish a full privacy policy and security report prior to launch.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do I claim rewards?</summary>
+        <p class="muted">During launch you will see a Claim button in the Gift Hub section. Follow the wallet connect flow to receive your voucher.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year">2025</span> CoinMarketCap Toolbar. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Simple scripts for button stubs and photo preview -->
+  <script>
+    // set current year
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    function onInstallClick() {
+      const el = document.getElementById('install');
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+      else alert('Open the Install section to choose your browser.');
+    }
+
+    function onStoreOpen(store) {
+      const stores = {
+        chrome: 'https://chrome.google.com/webstore',
+        edge: 'https://microsoftedge.microsoft.com/addons',
+        firefox: 'https://addons.mozilla.org/firefox/'
+      };
+      const url = stores[store] || stores.chrome;
+      window.open(url, '_blank');
+    }
+
+    async function onWalletConnect() {
+      const confirmed = confirm('Connect wallet now? This is a demo stub.');
+      if (confirmed) {
+        const walletAddress = prompt('Enter your wallet address to connect (demo):');
+        if (walletAddress) alert('Wallet connected: ' + walletAddress);
+      }
+    }
+
+    function onClaimReward() {
+      const confirmed = confirm('Claim/Install now? This will attempt to verify eligibility (demo).');
+      if (confirmed) {
+        alert('If eligible, your voucher will be added to your Gift Hub account. This is a demo stub.');
+      }
+    }
+
+    function previewPhoto(event) {
+      const input = event.target;
+      const placeholder = document.getElementById('photoPlaceholder');
+      if (input.files && input.files[0]) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+          placeholder.style.backgroundImage = 'url(' + e.target.result + ')';
+          placeholder.classList.add('has-photo');
+          placeholder.innerHTML = '';
+        };
+        reader.readAsDataURL(input.files[0]);
+      }
+    }
+  </script>
+</body>
+</html>
